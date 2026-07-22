@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Fish</title>
+</head>
+<body>
+    <h1>Welcome to Tre.O's Fish Project</h1>
+    <p>This is a test repository exploring fish-related data.</p>
+</body>
+</html>
